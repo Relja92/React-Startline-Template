@@ -1,0 +1,223 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   THEME OVERRIDES
+   ═══════════════════════════════════════════════════════════════════════════
+   Each [data-theme] block overrides the color tokens from index.css.
+   Applied to <html data-theme="..."> at runtime via the ThemeSwitcher.
+
+   Only colors change — spacing, typography, radius, shadows stay consistent.
+   This is the power of design tokens: one CSS file, complete re-brand.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Emerald ─── */
+[data-theme="emerald"] {
+  --color-brand: #10b981;
+  --color-brand-hover: #059669;
+  --color-brand-soft: #d1fae5;
+  --color-brand-ring: rgba(16, 185, 129, 0.18);
+  --color-border-focus: #10b981;
+  --color-primary: #064e3b;
+  --color-bg-alt: #f0fdf4;
+  --color-bg-subtle: #ecfdf5;
+  --color-border: #d1fae5;
+  --color-border-strong: #a7f3d0;
+}
+
+/* ─── Violet ─── */
+[data-theme="violet"] {
+  --color-brand: #8b5cf6;
+  --color-brand-hover: #7c3aed;
+  --color-brand-soft: #ede9fe;
+  --color-brand-ring: rgba(139, 92, 246, 0.18);
+  --color-border-focus: #8b5cf6;
+  --color-primary: #1e1b4b;
+  --color-bg-alt: #faf5ff;
+  --color-bg-subtle: #f5f3ff;
+  --color-border: #e9d5ff;
+  --color-border-strong: #c4b5fd;
+}
+
+/* ─── Rose ─── */
+[data-theme="rose"] {
+  --color-brand: #f43f5e;
+  --color-brand-hover: #e11d48;
+  --color-brand-soft: #ffe4e6;
+  --color-brand-ring: rgba(244, 63, 94, 0.18);
+  --color-border-focus: #f43f5e;
+  --color-primary: #1c1917;
+  --color-secondary: #57534e;
+  --color-muted: #a8a29e;
+  --color-bg-alt: #fff1f2;
+  --color-bg-subtle: #fef2f2;
+  --color-border: #fecdd3;
+  --color-border-strong: #fda4af;
+}
+
+/* ─── Amber ─── */
+[data-theme="amber"] {
+  --color-brand: #f59e0b;
+  --color-brand-hover: #d97706;
+  --color-brand-soft: #fef3c7;
+  --color-brand-ring: rgba(245, 158, 11, 0.18);
+  --color-border-focus: #f59e0b;
+  --color-primary: #1c1917;
+  --color-secondary: #57534e;
+  --color-muted: #a8a29e;
+  --color-bg-alt: #fffbeb;
+  --color-bg-subtle: #fef9c3;
+  --color-border: #fde68a;
+  --color-border-strong: #fcd34d;
+}
+
+/* ─── Slate ─── */
+[data-theme="slate"] {
+  --color-brand: #475569;
+  --color-brand-hover: #334155;
+  --color-brand-soft: #f1f5f9;
+  --color-brand-ring: rgba(71, 85, 105, 0.18);
+  --color-border-focus: #475569;
+}
+
+/* ─── Teal ─── */
+[data-theme="teal"] {
+  --color-brand: #14b8a6;
+  --color-brand-hover: #0d9488;
+  --color-brand-soft: #ccfbf1;
+  --color-brand-ring: rgba(20, 184, 166, 0.18);
+  --color-border-focus: #14b8a6;
+  --color-bg-alt: #f0fdfa;
+  --color-bg-subtle: #f0fdfa;
+  --color-border: #99f6e4;
+  --color-border-strong: #5eead4;
+}
+
+/* ─── Midnight (dark) ─── */
+[data-theme="midnight"] {
+  --color-brand: #60a5fa;
+  --color-brand-hover: #3b82f6;
+  --color-brand-soft: rgba(96, 165, 250, 0.12);
+  --color-brand-ring: rgba(96, 165, 250, 0.25);
+  --color-border-focus: #60a5fa;
+  --color-primary: #f1f5f9;
+  --color-secondary: #94a3b8;
+  --color-muted: #64748b;
+  --color-disabled: #475569;
+  --color-bg: #0f172a;
+  --color-bg-alt: #1e293b;
+  --color-bg-subtle: #1e293b;
+  --color-bg-input: #1e293b;
+  --color-bg-hover: #334155;
+  --color-bg-active: #334155;
+  --color-border: #334155;
+  --color-border-strong: #475569;
+  --color-success: #34d399;
+  --color-success-soft: rgba(52, 211, 153, 0.12);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.12);
+  --color-error: #f87171;
+  --color-error-soft: rgba(248, 113, 113, 0.12);
+  --color-purple: #a78bfa;
+  --color-purple-soft: rgba(167, 139, 250, 0.12);
+  --color-gray-50: #1e293b;
+  --color-gray-100: #1e293b;
+  --color-gray-200: #334155;
+  --color-gray-300: #475569;
+  --color-gray-400: #64748b;
+  --color-gray-500: #94a3b8;
+  --color-gray-600: #cbd5e1;
+  --color-gray-700: #e2e8f0;
+  --color-gray-800: #f1f5f9;
+  --color-gray-900: #f8fafc;
+  --color-gray-950: #ffffff;
+  --color-dot-red: #f87171;
+  --color-dot-yellow: #fbbf24;
+  --color-dot-green: #34d399;
+  color-scheme: dark;
+}
+
+/* ─── Noir (dark) ─── */
+[data-theme="noir"] {
+  --color-brand: #a78bfa;
+  --color-brand-hover: #8b5cf6;
+  --color-brand-soft: rgba(167, 139, 250, 0.1);
+  --color-brand-ring: rgba(167, 139, 250, 0.25);
+  --color-border-focus: #a78bfa;
+  --color-primary: #fafafa;
+  --color-secondary: #a1a1aa;
+  --color-muted: #71717a;
+  --color-disabled: #3f3f46;
+  --color-bg: #09090b;
+  --color-bg-alt: #18181b;
+  --color-bg-subtle: #18181b;
+  --color-bg-input: #18181b;
+  --color-bg-hover: #27272a;
+  --color-bg-active: #3f3f46;
+  --color-border: #27272a;
+  --color-border-strong: #3f3f46;
+  --color-success: #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.1);
+  --color-warning: #facc15;
+  --color-warning-soft: rgba(250, 204, 21, 0.1);
+  --color-error: #f87171;
+  --color-error-soft: rgba(248, 113, 113, 0.1);
+  --color-purple: #c084fc;
+  --color-purple-soft: rgba(192, 132, 252, 0.1);
+  --color-gray-50: #18181b;
+  --color-gray-100: #18181b;
+  --color-gray-200: #27272a;
+  --color-gray-300: #3f3f46;
+  --color-gray-400: #71717a;
+  --color-gray-500: #a1a1aa;
+  --color-gray-600: #d4d4d8;
+  --color-gray-700: #e4e4e7;
+  --color-gray-800: #f4f4f5;
+  --color-gray-900: #fafafa;
+  --color-gray-950: #ffffff;
+  --color-dot-red: #f87171;
+  --color-dot-yellow: #facc15;
+  --color-dot-green: #4ade80;
+  color-scheme: dark;
+}
+
+/* ─── Sunset (dark) ─── */
+[data-theme="sunset"] {
+  --color-brand: #fb923c;
+  --color-brand-hover: #f97316;
+  --color-brand-soft: rgba(251, 146, 60, 0.12);
+  --color-brand-ring: rgba(251, 146, 60, 0.25);
+  --color-border-focus: #fb923c;
+  --color-primary: #fafaf9;
+  --color-secondary: #a8a29e;
+  --color-muted: #78716c;
+  --color-disabled: #57534e;
+  --color-bg: #1c1917;
+  --color-bg-alt: #292524;
+  --color-bg-subtle: #292524;
+  --color-bg-input: #292524;
+  --color-bg-hover: #44403c;
+  --color-bg-active: #44403c;
+  --color-border: #44403c;
+  --color-border-strong: #57534e;
+  --color-success: #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.1);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.1);
+  --color-error: #f87171;
+  --color-error-soft: rgba(248, 113, 113, 0.1);
+  --color-purple: #c084fc;
+  --color-purple-soft: rgba(192, 132, 252, 0.1);
+  --color-gray-50: #292524;
+  --color-gray-100: #292524;
+  --color-gray-200: #44403c;
+  --color-gray-300: #57534e;
+  --color-gray-400: #78716c;
+  --color-gray-500: #a8a29e;
+  --color-gray-600: #d6d3d1;
+  --color-gray-700: #e7e5e4;
+  --color-gray-800: #f5f5f4;
+  --color-gray-900: #fafaf9;
+  --color-gray-950: #ffffff;
+  --color-dot-red: #f87171;
+  --color-dot-yellow: #fbbf24;
+  --color-dot-green: #4ade80;
+  color-scheme: dark;
+}

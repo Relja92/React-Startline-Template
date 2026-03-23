@@ -1,0 +1,407 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   STARTLINE DESIGN TOKENS
+   ═══════════════════════════════════════════════════════════════════════════
+   Every visual decision lives here. Change these values to re-theme
+   the entire application — no component changes needed.
+
+   Organization:
+   1. Colors         — brand, semantic, surface, gray scale
+   2. Typography     — font families, sizes, weights, line heights, tracking
+   3. Spacing        — consistent scale used for padding, margin, gap
+   4. Sizing         — fixed dimensions (containers, navbars, icons)
+   5. Border Radius  — shape scale
+   6. Shadows        — elevation scale
+   7. Z-Index        — stacking order
+   8. Transitions    — motion timing
+   9. Opacity        — state-based transparency
+   10. Animations    — keyframe references
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@theme {
+
+  /* ─── 1. COLORS ─────────────────────────────────────────────────────────
+     Brand colors, semantic colors, surface/background colors, and gray scale.
+     All component colors reference these tokens. To re-brand:
+     change --color-brand-* and the entire UI updates.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  /* Brand */
+  --color-brand: #00AEEF;
+  --color-brand-hover: #0098d4;
+  --color-brand-soft: #e6f7fd;
+  --color-brand-ring: rgba(0, 174, 239, 0.18);
+
+  /* Semantic */
+  --color-success: #16a34a;
+  --color-success-soft: #dcfce7;
+  --color-warning: #f59e0b;
+  --color-warning-soft: #fef3c7;
+  --color-error: #ef4444;
+  --color-error-soft: #fee2e2;
+  --color-purple: #8b5cf6;
+  --color-purple-soft: #ede9fe;
+
+  /* Text */
+  --color-primary: #0f1729;
+  --color-secondary: #475569;
+  --color-muted: #94a3b8;
+  --color-disabled: #cbd5e1;
+
+  /* Surfaces & Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8fafc;
+  --color-bg-subtle: #f1f5f9;
+  --color-bg-input: #ffffff;
+  --color-bg-hover: #f1f5f9;
+  --color-bg-active: #e2e8f0;
+
+  /* Borders */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-border-focus: #00AEEF;
+
+  /* Decorative (browser chrome dots) */
+  --color-dot-red: #ff5f57;
+  --color-dot-yellow: #ffbd2e;
+  --color-dot-green: #28c840;
+
+
+  /* ─── 2. TYPOGRAPHY ────────────────────────────────────────────────────
+     Font families, size scale, weight scale, line-height scale, and
+     letter-spacing scale. All text styling references these.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  /* Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+
+  /* Size Scale — from display headings down to micro labels */
+  --font-size-hero: 60px;
+  --font-size-hero-mobile: 40px;
+  --font-size-h2: 36px;
+  --font-size-h2-mobile: 32px;
+  --font-size-h3: 32px;
+  --font-size-h3-mobile: 26px;
+  --font-size-feature-title: 22px;
+  --font-size-logo: 19px;
+  --font-size-card-title-lg: 18px;
+  --font-size-card-title: 17px;
+  --font-size-body-lg: 17.5px;
+  --font-size-card-title-sm: 16px;
+  --font-size-body: 15.5px;
+  --font-size-body-md: 15px;
+  --font-size-body-sm: 14.5px;
+  --font-size-body-xs: 14px;
+  --font-size-small: 13.5px;
+  --font-size-caption: 13px;
+  --font-size-tag: 12px;
+  --font-size-micro: 11px;
+  --font-size-nano: 10px;
+  --font-size-price: 28px;
+
+  /* Letter Spacing */
+  --tracking-label: 1.2px;
+
+
+  /* ─── 3. SPACING ───────────────────────────────────────────────────────
+     Consistent spacing scale for padding, margin, and gap.
+     Use these instead of Tailwind's default spacing for brand consistency.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  /* Numeric scale — used by components, affected by density customizer */
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Semantic — named by purpose */
+  --space-section-y: 80px;
+  --space-section-y-lg: 96px;
+  --space-section-gap: 56px;
+  --space-card-padding: 24px;
+  --space-card-padding-lg: 40px;
+  --space-input-x: 16px;
+  --space-input-y: 10px;
+  --space-page-x: 28px;
+
+
+  /* ─── 4. SIZING ────────────────────────────────────────────────────────
+     Fixed dimensions for containers, navbars, sidebars, icons, avatars.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  /* Containers */
+  --size-container: 1180px;
+  --size-container-sm: 800px;
+  --size-container-xs: 700px;
+
+  /* Chrome */
+  --size-navbar: 72px;
+  --size-navbar-scrolled: 60px;
+  --size-sidebar: 200px;
+  --size-sidebar-tabs: 220px;
+
+  /* Icons */
+  --size-icon-xl: 56px;
+  --size-icon-lg: 48px;
+  --size-icon-md: 40px;
+  --size-icon-sm: 32px;
+  --size-icon-xs: 24px;
+
+  /* Avatars */
+  --size-avatar-xl: 56px;
+  --size-avatar-lg: 40px;
+  --size-avatar-md: 32px;
+  --size-avatar-sm: 28px;
+  --size-avatar-xs: 20px;
+
+
+
+  /* ─── 5. BORDER RADIUS ─────────────────────────────────────────────────
+     Shape scale from sharp to fully rounded.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-default: 6px;
+  --radius-md: 8px;
+  --radius-badge: 8px;
+  --radius-inner-sm: 10px;
+  --radius-inner: 12px;
+  --radius-card: 14px;
+  --radius-card-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 100px;
+  --radius-full: 9999px;
+
+
+  /* ─── 6. SHADOWS ───────────────────────────────────────────────────────
+     Elevation scale from subtle to dramatic. Plus brand-colored shadows.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-default: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 6px 12px -2px rgba(0, 0, 0, 0.08), 0 3px 6px -3px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.08), 0 4px 10px -4px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 40px -4px rgba(0, 0, 0, 0.1), 0 8px 16px -6px rgba(0, 0, 0, 0.05);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.2);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  /* Brand shadows (used on CTAs, primary actions) */
+  --shadow-btn: 0 2px 8px rgba(0, 174, 239, 0.25);
+  --shadow-btn-hover: 0 4px 16px rgba(0, 174, 239, 0.3);
+  --shadow-card-hover: 0 4px 20px rgba(0, 174, 239, 0.12);
+  --shadow-focus-ring: 0 0 0 3px rgba(0, 174, 239, 0.18);
+
+
+  /* ─── 7. Z-INDEX ───────────────────────────────────────────────────────
+     Named stacking order. Never use arbitrary z-index values.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --z-base: 0;
+  --z-dropdown: 50;
+  --z-sticky: 60;
+  --z-overlay: 70;
+  --z-modal: 100;
+  --z-toast: 110;
+  --z-max: 999;
+
+
+  /* ─── 8. TRANSITIONS ───────────────────────────────────────────────────
+     Motion timing tokens. Consistent feel across all interactions.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --duration-fast: 150ms;
+  --duration-default: 200ms;
+  --duration-moderate: 300ms;
+  --duration-slow: 500ms;
+
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+
+
+  /* ─── 9. OPACITY ───────────────────────────────────────────────────────
+     State-based opacity values.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --opacity-disabled: 0.5;
+  --opacity-hover: 0.8;
+  --opacity-muted: 0.6;
+  --opacity-placeholder: 0.5;
+
+
+  /* ─── 10. ANIMATIONS ───────────────────────────────────────────────────
+     Keyframe animation references for utility classes.
+     ──────────────────────────────────────────────────────────────────────── */
+
+  --animate-fade-in-up: fadeInUp 0.7s var(--ease-spring) forwards;
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-float-1: float1 4s ease-in-out infinite;
+  --animate-float-2: float2 3.5s ease-in-out infinite 0.5s;
+  --animate-float-3: float3 5s ease-in-out infinite 1s;
+  --animate-slide-in: slideInRight 0.5s ease-out forwards;
+  --animate-draw-line: drawLine 3s ease-in-out forwards;
+  --animate-fill-reveal: fillReveal 2s ease-in-out 0.8s forwards;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BASE STYLES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-primary);
+    background: var(--color-bg);
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  code, kbd, pre {
+    font-family: var(--font-mono);
+  }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   KEYFRAMES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float1 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes float3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(2deg); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideFromRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideFromLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes drawLine {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fillReveal {
+  from { opacity: 0; }
+  to { opacity: 0.15; }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   UTILITY CLASSES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: var(--animate-fade-in-up);
+    opacity: 0;
+  }
+
+  .perspective-mock {
+    perspective: 1468px;
+  }
+  .perspective-mock > div {
+    transform: rotateY(-8deg) rotateX(4deg);
+    transition: transform var(--duration-slow) var(--ease-spring);
+  }
+  .perspective-mock:hover > div {
+    transform: rotateY(-2deg) rotateX(1deg);
+  }
+
+  .chart-line {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: var(--animate-draw-line);
+  }
+  .chart-fill {
+    animation: var(--animate-fill-reveal);
+    opacity: 0;
+  }
+
+  .dot-pattern {
+    background-image: radial-gradient(circle, var(--color-brand) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   SCROLLBAR
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border-strong); border-radius: 3px; }
